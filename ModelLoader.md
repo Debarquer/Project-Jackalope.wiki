@@ -1,1 +1,0 @@
-The model loader loads in models on .obj format. It takes in xyz coordinates, normals and uvs.
